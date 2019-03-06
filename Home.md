@@ -31,6 +31,7 @@
 ## Contribute
 > * Contributions are welcome!
 > * Submit bugs and help verify fixes
+
 > [File an issue](https://github.com/avdbrink/VSTS-SSAS-Extension/issues)
 
 ## Latest Updates
