@@ -6,7 +6,7 @@
 > Tabular Projects are build using the standard MSBuild component in TFS Build services. (Use Visual Studio Build task or MSBuild task)
 > Multidimensional projects are build using the SSASBuild compontent from this package. This is because Multidimensional projects are not supported by msbuild
 > For building multi dimensionals make sure you use a build agent that has Visual Studio with at least SSDT functionallity installed.
-> The deploy component than takes the .asdatabase created by the build to deploy the model to the server\n
+> The deploy component than takes the .asdatabase created by the build to deploy the model to the server
 > [Build of Projects](https://docs.microsoft.com/en-us/sql/analysis-services/multidimensional-models/build-analysis-services-projects-ssdt)
 
 ### How to Setup build
